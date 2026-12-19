@@ -30,7 +30,9 @@
 
 |                      深色主题                      |                      浅色主题                      |
 | :--------------------------------------------: | :--------------------------------------------: |
-| ![](assets/image-20261219-122024-c633b743.png) | ![](assets/image-20261219-122058-3dec736e.png) |
+| <img width="962" height="572" alt="QQ_2026-12-19_12-20-49" src="https://github.com/user-attachments/assets/14d506ff-5f30-4209-abb6-af11be88e979" />
+ |  <img width="962" height="572" alt="QQ_2026-12-19_12-25-26" src="https://github.com/user-attachments/assets/9851eb34-7a27-491c-b321-c9731cdf0297" />
+ |
 
 </div>
 
