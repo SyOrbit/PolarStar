@@ -28,11 +28,11 @@
 
 <div align="center">
 
-|                      深色主题                      |                      浅色主题                      |
+|                      深色主题                            |                                                                                                                       浅色主题                      |
 | :--------------------------------------------: | :--------------------------------------------: |
-| <img width="962" height="572" alt="QQ_2026-12-19_12-20-49" src="https://github.com/user-attachments/assets/14d506ff-5f30-4209-abb6-af11be88e979" />
- |  <img width="962" height="572" alt="QQ_2026-12-19_12-25-26" src="https://github.com/user-attachments/assets/9851eb34-7a27-491c-b321-c9731cdf0297" />
+| <img width="962" height="572" alt="QQ_2026-12-19_12-20-49" src="https://github.com/user-attachments/assets/14d506ff-5f30-4209-abb6-af11be88e979" />|  <img width="962" height="572" alt="QQ_2026-12-19_12-25-26" src="https://github.com/user-attachments/assets/9851eb34-7a27-491c-b321-c9731cdf0297" />
  |
+ 
 
 </div>
 
